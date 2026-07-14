@@ -1,16 +1,82 @@
-# React + Vite
+# Student Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack task management application built with the MERN stack. Users can securely register, log in, and manage their own tasks using JWT authentication.
 
-Currently, two official plugins are available:
+## Working...
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Frontend:** https://student-task-manager-frontend-lyart.vercel.app
 
-## React Compiler
+**Backend:** https://task-manager-backend-7mxm.onrender.com
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## GitHub
 
-## Expanding the ESLint configuration
+**Frontend:** https://github.com/ajana17/student-task-manager-frontend
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Backend:** https://github.com/ajana17/task-manager-backend
+
+## Features
+
+- User Registration & Login
+- JWT Authentication
+- User-specific Tasks
+- Add, Edit, Delete Tasks
+- Mark Tasks as Complete/Undo
+- Protected Routes
+- Secure Password Hashing (bcrypt)
+
+## Tech Stack
+
+**Frontend**
+- React
+- Vite
+- React Router
+- Axios
+
+**Backend**
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose
+- JWT
+- bcrypt
+
+**Deployment**
+- Vercel
+- Render
+
+## Run Locally
+
+### Backend
+
+```bash
+npm install
+node server.js
+```
+
+### Frontend
+
+```bash
+npm install
+npm run dev
+```
+
+## Environment Variables
+
+### Backend (.env)
+
+```env
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+```
+
+### Frontend (.env)
+
+```env
+VITE_API_URL=http://localhost:5000
+```
+
+## Created by
+
+**Aditi Jana**
+
+GitHub: https://github.com/ajana17
